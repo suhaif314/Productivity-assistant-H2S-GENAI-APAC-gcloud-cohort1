@@ -1,0 +1,5 @@
+google-adk==1.28.0
+langchain-core>=0.2.0
+python-dotenv>=1.0.0
+pg8000>=1.31.0
+google-auth>=2.27.0
